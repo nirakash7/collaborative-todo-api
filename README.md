@@ -37,13 +37,13 @@ The Collaborative To-Do List REST API is a backend application developed using N
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nirakash7/collaborative-todo-api.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd TODO-LIST
+cd collaborative-todo-api
 ```
 
 Install dependencies:
